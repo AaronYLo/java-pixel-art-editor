@@ -1,6 +1,6 @@
 # java-pixel-art-editor
 
-A desktop app I built in Java for drawing pixel art and exporting it as a tile map. You can paint on a grid, fill regions, draw rectangles, and save your work to edit later.
+A Java desktop pixel art editor I built from November to December 2024. It includes drawing tools, save and load support, and an export feature that converts the canvas into a numeric tile map.
 
 ## Features
 
